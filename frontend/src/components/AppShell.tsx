@@ -1,5 +1,5 @@
 import {useNavigate, useSearchParams} from "react-router-dom";
-import {useFeedmeDashboard} from "../hooks/use-feedme-dashboard.ts";
+import {useFeedappDashboard} from "../hooks/use-feedapp-dashboard.ts";
 import {useState} from "react";
 import {FiSearch} from "react-icons/fi";
 import {UserCard} from "./UserCard.tsx";
@@ -48,7 +48,7 @@ export function AppSell({activeUserId}: AppShellProps) {
         selectedUserFeed,
         loadMoreHome,
         loadMoreSelectedUser
-    } = useFeedmeDashboard(activeUserId);
+    } = useFeedappDashboard(activeUserId);
 
     const [isSearchOpen, setIsSearchOpen] = useState(false);
 

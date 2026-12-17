@@ -12,7 +12,7 @@ import {getDashboardResource, invalidateDashboardResource} from "../lib/dashboar
 import type {DashboardData, FeedItem, FollowResponse, TimelinePageResponse, UserProfile} from "../types.ts";
 import {feedApi} from "../lib/api.ts";
 
-export function useFeedmeDashboard(activeUserId: string) {
+export function useFeedappDashboard(activeUserId: string) {
     const dashboardPromise = useMemo(() => getDashboardResource(activeUserId), [activeUserId]);
 
     const initialData = use<DashboardData>(dashboardPromise);

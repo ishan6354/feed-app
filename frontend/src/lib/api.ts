@@ -31,7 +31,7 @@ function createIdempotencyKey() {
         return globalThis.crypto.randomUUID();
     }
 
-    return `feedme-${Date.now()}-${Math.random().toString(36).slice(2, 12)}`;
+    return `feedapp-${Date.now()}-${Math.random().toString(36).slice(2, 12)}`;
 }
 
 export const feedApi = {
